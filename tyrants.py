@@ -72,7 +72,7 @@ def main(start_month_str:Optional[str], start_year:Optional[int]):
     random.seed(seed)
 
     print(f"Top ranked wiki articles for 01-{month_index}-{year} : {article_titles}")
-    print(f"{seed}")
+    print(f"Seed: {seed}")
 
     tyrants = []
     with open('tyrants.txt') as f:
